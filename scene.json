@@ -167,14 +167,14 @@
                   "resource": {
                     "primitive": "x"
                   },
-                  "size": 7.6,
+                  "size": 6.8,
                   "outline": {
                     "color": [
                       229,
                       57,
                       53
                     ],
-                    "size": 1.52
+                    "size": 1.3599999999999999
                   }
                 }
               ]
