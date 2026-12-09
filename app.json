@@ -117,7 +117,7 @@
         "id": "responseiq",
         "label": "ResponseIQ planning engine",
         "bundlePath": "./src/behaviors/responseiq.js",
-        "sourceSha256": "8ff17edd17798da944032ee9fdb2de583958395e7cb10a8f530221ad72eff031",
+        "sourceSha256": "00df726b4fc03b88b389c5227509f3090ca8cafb8179e677a1dc453105bde3e3",
         "sourceFiles": [
           "src/services/analysis.js",
           "src/services/result-cache.js",
@@ -132,10 +132,12 @@
           "esri/geometry/Polygon",
           "esri/geometry/Polyline",
           "esri/geometry/operators/differenceOperator",
+          "esri/geometry/operators/generalizeOperator",
           "esri/geometry/operators/geodeticAreaOperator",
           "esri/geometry/operators/geodeticLengthOperator",
           "esri/geometry/operators/intersectionOperator",
           "esri/geometry/operators/unionOperator",
+          "esri/layers/FeatureLayer",
           "esri/layers/GraphicsLayer",
           "esri/portal/Portal",
           "esri/request",
@@ -186,7 +188,7 @@
             "actionId": "iq-community-click"
           }
         ],
-        "installedAt": "2026-12-09T21:08:03.767Z"
+        "installedAt": "2026-12-09T22:13:36.852Z"
       },
       {
         "id": "live-traffic-cameras",
@@ -239,7 +241,7 @@
         "runtime/theme.js": "021d393948b25b63f69f7fe2c0f66c373a76161b68bad02af28ceae7f4349ab9",
         "runtime/shell.css": "4a3e1f238ca5893da1a6be275e2bcbde37036b14544d92691153792ee4246326",
         "runtime/locale.js": "46349672319be1ac5d5dad8acc10db2b7f4798319ecdf314332aec6fa00bd3f2",
-        "runtime/auth.js": "a6c6f7b42b4cc54a7841173e9e176b6ffcd676dfdc937c0b4ab0d4f67ca998ec",
+        "runtime/auth.js": "d9b571567ed95e1ad8b392e6c42a30cbf8372ab0578a3e4e186d714fcdbf5565",
         "nova-app.d.ts": "57166c0257bff32fe20f0870d6c92683eb2b15753f1e45c7f9ceee36da5097bf",
         "nova-design.schema.json": "adec466c7735f9bb1929b68f1565a597c34981515064302c46614039b499c255"
       }
@@ -249,7 +251,7 @@
       "design/manifest.json": "5adc5c56e809ecb0e990c270773664cc43c8dea31b9aede984ce61dea710b640",
       "design/tokens.json": "37a9cd844516dd4211cd66e4c7194ec005a2acd5dcb1ada80617e23784a4e971",
       "src/behaviors/live-traffic-cameras.js": "2a00f59a0fd8ea0bf33f65a98a4dddb8b35e18ecaf48e6433115b87f14eb4ee6",
-      "src/behaviors/responseiq.js": "917145942ecbd037f6bd115a77ecaa11efc96d19a9621fb35b19d409e77a5250",
+      "src/behaviors/responseiq.js": "9c718cae64ed23d0517e862092ee2cc1fc6e92cfbc7dc1b37d978096464320ce",
       "src/services/analysis.js": "a6d50a1459a4d2381f0afb97bfc8065a9d6fea851b773a811250bbeb76741ecb",
       "src/services/redesign-extension.txt": "4521bcbfc4020b87edc94a1b865c7db6d39c229c7daeeb980c86aac31c9a193e",
       "src/services/result-cache.js": "7cb10e20f8a0de408b36c5f8aecb9b0d9f988d83e1d7204730ccd093e49ac84f",
