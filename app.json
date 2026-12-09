@@ -117,7 +117,7 @@
         "id": "responseiq",
         "label": "ResponseIQ planning engine",
         "bundlePath": "./src/behaviors/responseiq.js",
-        "sourceSha256": "85602c48fb079fec5c2ab25c548165259c829297fd88c63c109d4d8ca7fc256c",
+        "sourceSha256": "15a96e25b5028aa99b03f4e8ca617d11e69daa5e5ca6b4bb0b1f8f519b3dc8e0",
         "sourceFiles": [
           "src/services/analysis.js",
           "src/services/credit-awareness.js",
@@ -188,13 +188,13 @@
             "actionId": "iq-community-click"
           }
         ],
-        "installedAt": "2026-12-09T23:27:18.019Z"
+        "installedAt": "2026-12-09T23:51:59.114Z"
       },
       {
         "id": "live-traffic-cameras",
         "label": "Live Traffic Cameras",
         "bundlePath": "./src/behaviors/live-traffic-cameras.js",
-        "sourceSha256": "657c14dbadd8939117d71190b2f0ed532f9e6ce1c76085fa2c5b65057aed2329",
+        "sourceSha256": "3dbb18e5a6d3d9547eb8fc7471ab0873bebf7da1825b35551fee1b8a56f263c3",
         "sourceFiles": [
           "src/services/selection-state.js",
           "src/utils/selection-policy.js"
@@ -223,7 +223,7 @@
             "actionId": "camera-alberta-select"
           }
         ],
-        "installedAt": "2026-12-09T21:09:17.868Z"
+        "installedAt": "2026-12-09T23:50:33.280Z"
       }
     ]
   },
@@ -241,7 +241,7 @@
         "runtime/theme.js": "021d393948b25b63f69f7fe2c0f66c373a76161b68bad02af28ceae7f4349ab9",
         "runtime/shell.css": "4a3e1f238ca5893da1a6be275e2bcbde37036b14544d92691153792ee4246326",
         "runtime/locale.js": "46349672319be1ac5d5dad8acc10db2b7f4798319ecdf314332aec6fa00bd3f2",
-        "runtime/auth.js": "b65f7a5214c5e85063ec914df56c12d838f8c039329f640d9ad7becc62b5e4df",
+        "runtime/auth.js": "138c48319db76e37e970502919b317e757fbada3e0e966315da807eaefdf2fa7",
         "nova-app.d.ts": "57166c0257bff32fe20f0870d6c92683eb2b15753f1e45c7f9ceee36da5097bf",
         "nova-design.schema.json": "adec466c7735f9bb1929b68f1565a597c34981515064302c46614039b499c255"
       }
@@ -250,14 +250,14 @@
       "design/DESIGN.md": "eace9c08fe15d49b53d5fa5dc7101ba3f9f7b24c65147e564060694323260295",
       "design/manifest.json": "5adc5c56e809ecb0e990c270773664cc43c8dea31b9aede984ce61dea710b640",
       "design/tokens.json": "37a9cd844516dd4211cd66e4c7194ec005a2acd5dcb1ada80617e23784a4e971",
-      "src/behaviors/live-traffic-cameras.js": "2a00f59a0fd8ea0bf33f65a98a4dddb8b35e18ecaf48e6433115b87f14eb4ee6",
-      "src/behaviors/responseiq.js": "8f04264a7e43984e32310b990973dc434511fb9d00effa462ee0e3631fa32a13",
+      "src/behaviors/live-traffic-cameras.js": "a6eaac6a67135adfc5efabf4372108f8abfb92290449d0f184d87405c725fc89",
+      "src/behaviors/responseiq.js": "4cbfae4d7f2a72c37f019c046582e2a314479e42a6ec44ef7b657b8c6064044f",
       "src/services/analysis.js": "3a3bbdad1d65711baabb95dfd628a8d93bee76c8b037ad47170237b92a8f7545",
       "src/services/credit-awareness.js": "8a94052b2d2f727d2ffc50ff4d081458efa74208f4b218c51659a9b5bb19ecc5",
       "src/services/redesign-extension.txt": "4521bcbfc4020b87edc94a1b865c7db6d39c229c7daeeb980c86aac31c9a193e",
       "src/services/result-cache.js": "7cb10e20f8a0de408b36c5f8aecb9b0d9f988d83e1d7204730ccd093e49ac84f",
       "src/services/selection-state.js": "e84831fd842578dcf9e943696368f2b5ef064081f822a6814a3f37262d446915",
-      "src/services/workspaces.js": "928686b8e0057f97dfc939abafbc12cef2587ef3be984740c3e63b4662243f90",
+      "src/services/workspaces.js": "3531d624efe5c342baaebcbe235d4de04734aab4190bc3c003f2d4d54e4495b8",
       "src/styles/app.css": "ea822005a7b19ca059a2c769a68930b7c444313c6e6c047881de4b05c5ed4915",
       "src/tests/credit-awareness.test.js": "97e94b161a7d925c8425800fb80469b0e8117ab6664de4ac057ff47d09879b51",
       "src/tests/selection-policy.test.js": "cf12d660ba89db64d6725d109b225c63650913caafc2c6a693e5d20b6b64bc13",
