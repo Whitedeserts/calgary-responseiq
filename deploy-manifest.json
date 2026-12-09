@@ -1,0 +1,23 @@
+{
+  "kind": "arcgis-nova-deployable-app",
+  "version": "0.2",
+  "generatedAt": "2026-12-09T05:11:17.873Z",
+  "title": "Calgary ResponseIQ",
+  "authMode": "oauth",
+  "entry": "index.html",
+  "sourceAppPath": "outputs/apps/2026-10-29T07-44-32-d2fc27db-a3f4-40f0-b39e-7af4a256e907/index.html",
+  "files": {
+    "app": "app.json",
+    "map": "scene.json",
+    "runtime": "runtime/runtime.js",
+    "auth": "runtime/auth.js"
+  },
+  "sourceWorkspace": true,
+  "runtime": {
+    "build": "5db666219fbe5faeb2b43e48e1b09912da7300c45db314024eefbd61fe3694e9",
+    "sdkVersion": "5.2.4"
+  },
+  "portalUrl": "https://www.arcgis.com",
+  "appId": "vkqaGU3V72nO9jiM",
+  "deploymentUrl": "https://whitedeserts.github.io/calgary-responseiq/"
+}

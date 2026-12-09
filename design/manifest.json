@@ -1,0 +1,10 @@
+{
+  "name": "Beacon",
+  "origin": {
+    "id": "beacon",
+    "source": {
+      "kind": "built-in"
+    },
+    "sourceSha256": "fa0e2498e9e69ad85a83a605358ab230ddde9a946e91d7b35dd6b9479d125c57"
+  }
+}

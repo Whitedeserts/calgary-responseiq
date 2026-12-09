@@ -1,0 +1,3613 @@
+{
+  "operationalLayers": [
+    {
+      "id": "1a25936a040-layer-5",
+      "title": "Fire Stations",
+      "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+      "visibility": true,
+      "itemId": "83a9a15e8cdc4f88aae56d8c67bc519e",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "fieldConfigurations": [
+          {
+            "name": "STN_NUM",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "CREATED_DT",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "short",
+              "hour12": "always",
+              "timeStyle": "short"
+            }
+          },
+          {
+            "name": "MODIFIED_DT",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "short",
+              "hour12": "always",
+              "timeStyle": "short"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "labelingInfo": [
+            {
+              "labelExpression": "[NAME]",
+              "labelExpressionInfo": {
+                "expression": "$feature[\"NAME\"]"
+              },
+              "maxScale": 0,
+              "minScale": 35000,
+              "symbol": {
+                "type": "LabelSymbol3D",
+                "symbolLayers": [
+                  {
+                    "type": "Text",
+                    "font": {
+                      "family": "arial-unicode-ms",
+                      "weight": "bold"
+                    },
+                    "halo": {
+                      "color": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "size": 1
+                    },
+                    "material": {
+                      "color": [
+                        255,
+                        255,
+                        255
+                      ]
+                    },
+                    "size": 10,
+                    "text": ""
+                  }
+                ]
+              }
+            }
+          ],
+          "renderer": {
+            "type": "simple",
+            "label": "Fire station · firehouse",
+            "symbol": {
+              "type": "PointSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Icon",
+                  "resource": {
+                    "dataURI": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2229%22%20fill%3D%22%23173d4d%22%20stroke%3D%22%23f2fbfd%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M15%2027%2032%2015l17%2012v22H15Z%22%20fill%3D%22%23fbf7ed%22%20stroke%3D%22%23173d4d%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M26%2049V34h12v15%22%20fill%3D%22%23d76542%22%20stroke%3D%22%23173d4d%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M28%2022h8v7h-8Z%22%20fill%3D%22%23d76542%22%2F%3E%3Cpath%20d%3D%22M32%2018c-4%206%203%206%200%2010%207-4%206-9%200-10Z%22%20fill%3D%22%23f6a04a%22%2F%3E%3C%2Fsvg%3E"
+                  },
+                  "size": 24,
+                  "outline": {
+                    "color": [
+                      235,
+                      248,
+                      252
+                    ],
+                    "size": 1
+                  },
+                  "occludedVisibility": {
+                    "mode": "adaptive"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "1a25936a044-layer-6",
+      "opacity": 1,
+      "title": "2021 Federal Census Population and Dwellings by Community",
+      "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/2021 Federal Census Population and Dwellings by Community/FeatureServer/0",
+      "visibility": false,
+      "itemId": "7646334a09c44c38b04baabc4f36236e",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "minScale": 350000,
+        "fieldConfigurations": [
+          {
+            "name": "TOTAL_POP_HOUSEHOLD",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "POP_AGE_0_TO_14",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "POP_AGE_65_TO_84",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "POP_AGE_85_AND_OVER",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "PolygonSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Fill",
+                  "material": {
+                    "color": [
+                      116,
+                      146,
+                      166
+                    ],
+                    "transparency": 98
+                  },
+                  "outline": {
+                    "color": [
+                      138,
+                      168,
+                      190
+                    ],
+                    "transparency": 60,
+                    "size": 0.6
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "showLabels": false,
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "COMMUNITY_NAME",
+                "isEditable": true,
+                "label": "Community Name",
+                "visible": true
+              },
+              {
+                "fieldName": "TOTAL_POP_HOUSEHOLD",
+                "isEditable": true,
+                "label": "Total Population in private households",
+                "visible": true
+              },
+              {
+                "fieldName": "POP_AGE_0_TO_14",
+                "isEditable": true,
+                "label": "Age Group Population - 0 to 14 years",
+                "visible": true
+              },
+              {
+                "fieldName": "POP_AGE_65_TO_84",
+                "isEditable": true,
+                "label": "Age Group Population - 65 to 84 years",
+                "visible": true
+              },
+              {
+                "fieldName": "POP_AGE_85_AND_OVER",
+                "isEditable": true,
+                "label": "Age Group Population - 85 years and over",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "COMMUNITY_NAME",
+            "isEditable": true,
+            "label": "Community Name",
+            "visible": true
+          },
+          {
+            "fieldName": "TOTAL_POP_HOUSEHOLD",
+            "isEditable": true,
+            "label": "Total Population in private households",
+            "visible": true
+          },
+          {
+            "fieldName": "POP_AGE_0_TO_14",
+            "isEditable": true,
+            "label": "Age Group Population - 0 to 14 years",
+            "visible": true
+          },
+          {
+            "fieldName": "POP_AGE_65_TO_84",
+            "isEditable": true,
+            "label": "Age Group Population - 65 to 84 years",
+            "visible": true
+          },
+          {
+            "fieldName": "POP_AGE_85_AND_OVER",
+            "isEditable": true,
+            "label": "Age Group Population - 85 years and over",
+            "visible": true
+          }
+        ],
+        "title": "{COMMUNITY_NAME} — 2021 census"
+      }
+    },
+    {
+      "id": "1a25936a25c-layer-28",
+      "title": "CFD Incident Density by Community",
+      "visibility": false,
+      "layers": [
+        {
+          "id": "1a25936a47c-layer-63",
+          "title": "CFD SW COMMUNITIES",
+          "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/CFD_Incident_Density_by_Community/FeatureServer/8",
+          "visibility": false,
+          "itemId": "dfae1b8798264b34b882747789d89559",
+          "layerType": "ArcGISFeatureLayer",
+          "showLabels": false
+        },
+        {
+          "id": "1a25936a47d-layer-64",
+          "title": "CFD SE COMMUNITIES",
+          "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/CFD_Incident_Density_by_Community/FeatureServer/7",
+          "visibility": false,
+          "itemId": "dfae1b8798264b34b882747789d89559",
+          "layerType": "ArcGISFeatureLayer",
+          "showLabels": false
+        },
+        {
+          "id": "1a25936a47d-layer-65",
+          "title": "CFD NW COMMUNITIES",
+          "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/CFD_Incident_Density_by_Community/FeatureServer/6",
+          "visibility": false,
+          "itemId": "dfae1b8798264b34b882747789d89559",
+          "layerType": "ArcGISFeatureLayer",
+          "showLabels": false
+        },
+        {
+          "id": "1a25936a47d-layer-66",
+          "title": "CFD NE COMMUNITIES",
+          "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/CFD_Incident_Density_by_Community/FeatureServer/5",
+          "visibility": false,
+          "itemId": "dfae1b8798264b34b882747789d89559",
+          "layerType": "ArcGISFeatureLayer",
+          "showLabels": false
+        },
+        {
+          "id": "1a25936a47e-layer-67",
+          "title": "CFD SW CALL DENSITY",
+          "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/CFD_Incident_Density_by_Community/FeatureServer/4",
+          "visibility": false,
+          "itemId": "dfae1b8798264b34b882747789d89559",
+          "layerType": "ArcGISFeatureLayer",
+          "showLabels": false
+        },
+        {
+          "id": "1a25936a47e-layer-68",
+          "title": "CFD SE CALL DENSITY",
+          "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/CFD_Incident_Density_by_Community/FeatureServer/3",
+          "visibility": false,
+          "itemId": "dfae1b8798264b34b882747789d89559",
+          "layerType": "ArcGISFeatureLayer",
+          "showLabels": false
+        },
+        {
+          "id": "1a25936a47e-layer-69",
+          "title": "CFD NW CALL DENSITY",
+          "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/CFD_Incident_Density_by_Community/FeatureServer/2",
+          "visibility": false,
+          "itemId": "dfae1b8798264b34b882747789d89559",
+          "layerType": "ArcGISFeatureLayer",
+          "showLabels": false
+        },
+        {
+          "id": "1a25936a47e-layer-70",
+          "title": "CFD NE CALL DENSITY",
+          "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/CFD_Incident_Density_by_Community/FeatureServer/1",
+          "visibility": false,
+          "itemId": "dfae1b8798264b34b882747789d89559",
+          "layerType": "ArcGISFeatureLayer",
+          "showLabels": false
+        },
+        {
+          "id": "1a25936a47e-layer-71",
+          "title": "CFD CUMULATIVE INCIDENTS DENSITY",
+          "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/CFD_Incident_Density_by_Community/FeatureServer/0",
+          "visibility": true,
+          "itemId": "dfae1b8798264b34b882747789d89559",
+          "layerType": "ArcGISFeatureLayer",
+          "showLabels": false
+        }
+      ],
+      "layerType": "GroupLayer"
+    },
+    {
+      "id": "1a25936a025-layer-4",
+      "title": "Hospitals",
+      "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/Hospital/FeatureServer/0",
+      "visibility": false,
+      "itemId": "a7bd74c7bdee4c39a301a3e9506f5266",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "fieldConfigurations": [
+          {
+            "name": "X",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "Y",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "CREATED_DT",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "short",
+              "hour12": "always",
+              "timeStyle": "short"
+            }
+          },
+          {
+            "name": "MODIFIED_DT",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "short",
+              "hour12": "always",
+              "timeStyle": "short"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "label": "Hospital · medical cross",
+            "symbol": {
+              "type": "PointSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Icon",
+                  "resource": {
+                    "dataURI": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2229%22%20fill%3D%22%23164c68%22%20stroke%3D%22%23f2fbfd%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M25%2016h14v9h9v14h-9v9H25v-9h-9V25h9Z%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%23173d4d%22%20stroke-width%3D%222%22%2F%3E%3C%2Fsvg%3E"
+                  },
+                  "size": 24,
+                  "outline": {
+                    "color": [
+                      235,
+                      248,
+                      252
+                    ],
+                    "size": 1
+                  },
+                  "occludedVisibility": {
+                    "mode": "adaptive"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "showLabels": false
+    },
+    {
+      "id": "1a25936a0c3-layer-8",
+      "title": "Schools",
+      "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/School/FeatureServer/0",
+      "visibility": false,
+      "itemId": "c14f52b2715c487a82224a7517afbb78",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "minScale": 20000
+      },
+      "showLabels": false
+    },
+    {
+      "id": "1a25936a024-layer-3",
+      "opacity": 0.45,
+      "title": "Street Centreline",
+      "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/Street_Centreline/FeatureServer/0",
+      "visibility": false,
+      "itemId": "bef35baec2624edab84d7450e3a1e5ba",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "minScale": 20000,
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "LineSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Line",
+                  "material": {
+                    "color": [
+                      142,
+                      167,
+                      184
+                    ],
+                    "transparency": 40
+                  },
+                  "join": "round",
+                  "cap": "round",
+                  "size": 0.8,
+                  "pattern": {
+                    "type": "style",
+                    "style": "solid"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "showLabels": false
+    },
+    {
+      "id": "1a25936a171-layer-9",
+      "title": "Calgary 3D Buildings",
+      "url": "https://tiles.arcgis.com/tiles/AVP60cs0Q9PEA8rH/arcgis/rest/services/CALGIS_BUILDING_3D/SceneServer/layers/0",
+      "visibility": false,
+      "layerDefinition": {
+        "minScale": 0,
+        "maxScale": 0,
+        "drawingInfo": {
+          "labelingInfo": []
+        }
+      },
+      "itemId": "089f88ddfd8544af8db55dbdd16b8cab",
+      "layerType": "ArcGISSceneServiceLayer",
+      "showLabels": false
+    },
+    {
+      "id": "1a25936a04d-layer-7",
+      "title": "Calgary Equity Index Overlay Statistics",
+      "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/Calgary_Equity_Index_Overlay_Statistics/FeatureServer/0",
+      "visibility": false,
+      "itemId": "073ab51e8364485ea0eef4238fcf84b6",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "fieldConfigurations": [
+          {
+            "name": "VALUE",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "DATA_CURRENCY",
+            "fieldFormat": {
+              "type": "number",
+              "maximumFractionDigits": 0,
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "uniqueValue",
+            "field1": "RANKING",
+            "defaultLabel": "No reported value",
+            "defaultSymbol": {
+              "type": "PolygonSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Fill",
+                  "material": {
+                    "color": [
+                      120,
+                      130,
+                      138
+                    ],
+                    "transparency": 88
+                  },
+                  "outline": {
+                    "color": [
+                      185,
+                      199,
+                      207
+                    ],
+                    "transparency": 65,
+                    "size": 0.5
+                  }
+                }
+              ]
+            },
+            "uniqueValueGroups": [
+              {
+                "classes": [
+                  {
+                    "label": "Highest share quartile",
+                    "symbol": {
+                      "type": "PolygonSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Fill",
+                          "material": {
+                            "color": [
+                              197,
+                              111,
+                              18
+                            ]
+                          },
+                          "outline": {
+                            "color": [
+                              235,
+                              244,
+                              247
+                            ],
+                            "transparency": 55,
+                            "size": 0.7
+                          }
+                        }
+                      ]
+                    },
+                    "values": [
+                      [
+                        "1"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Upper-middle share quartile",
+                    "symbol": {
+                      "type": "PolygonSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Fill",
+                          "material": {
+                            "color": [
+                              230,
+                              164,
+                              67
+                            ]
+                          },
+                          "outline": {
+                            "color": [
+                              235,
+                              244,
+                              247
+                            ],
+                            "transparency": 55,
+                            "size": 0.7
+                          }
+                        }
+                      ]
+                    },
+                    "values": [
+                      [
+                        "2"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Lower-middle share quartile",
+                    "symbol": {
+                      "type": "PolygonSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Fill",
+                          "material": {
+                            "color": [
+                              216,
+                              197,
+                              150
+                            ]
+                          },
+                          "outline": {
+                            "color": [
+                              235,
+                              244,
+                              247
+                            ],
+                            "transparency": 55,
+                            "size": 0.7
+                          }
+                        }
+                      ]
+                    },
+                    "values": [
+                      [
+                        "3"
+                      ]
+                    ]
+                  },
+                  {
+                    "label": "Lowest share quartile",
+                    "symbol": {
+                      "type": "PolygonSymbol3D",
+                      "symbolLayers": [
+                        {
+                          "type": "Fill",
+                          "material": {
+                            "color": [
+                              199,
+                              211,
+                              217
+                            ]
+                          },
+                          "outline": {
+                            "color": [
+                              235,
+                              244,
+                              247
+                            ],
+                            "transparency": 55,
+                            "size": 0.7
+                          }
+                        }
+                      ]
+                    },
+                    "values": [
+                      [
+                        "4"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ],
+            "uniqueValueInfos": [
+              {
+                "label": "Highest share quartile",
+                "symbol": {
+                  "type": "PolygonSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Fill",
+                      "material": {
+                        "color": [
+                          197,
+                          111,
+                          18
+                        ]
+                      },
+                      "outline": {
+                        "color": [
+                          235,
+                          244,
+                          247
+                        ],
+                        "transparency": 55,
+                        "size": 0.7
+                      }
+                    }
+                  ]
+                },
+                "value": "1"
+              },
+              {
+                "label": "Upper-middle share quartile",
+                "symbol": {
+                  "type": "PolygonSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Fill",
+                      "material": {
+                        "color": [
+                          230,
+                          164,
+                          67
+                        ]
+                      },
+                      "outline": {
+                        "color": [
+                          235,
+                          244,
+                          247
+                        ],
+                        "transparency": 55,
+                        "size": 0.7
+                      }
+                    }
+                  ]
+                },
+                "value": "2"
+              },
+              {
+                "label": "Lower-middle share quartile",
+                "symbol": {
+                  "type": "PolygonSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Fill",
+                      "material": {
+                        "color": [
+                          216,
+                          197,
+                          150
+                        ]
+                      },
+                      "outline": {
+                        "color": [
+                          235,
+                          244,
+                          247
+                        ],
+                        "transparency": 55,
+                        "size": 0.7
+                      }
+                    }
+                  ]
+                },
+                "value": "3"
+              },
+              {
+                "label": "Lowest share quartile",
+                "symbol": {
+                  "type": "PolygonSymbol3D",
+                  "symbolLayers": [
+                    {
+                      "type": "Fill",
+                      "material": {
+                        "color": [
+                          199,
+                          211,
+                          217
+                        ]
+                      },
+                      "outline": {
+                        "color": [
+                          235,
+                          244,
+                          247
+                        ],
+                        "transparency": 55,
+                        "size": 0.7
+                      }
+                    }
+                  ]
+                },
+                "value": "4"
+              }
+            ]
+          }
+        }
+      },
+      "showLabels": false,
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "VALUE_LABEL",
+                "isEditable": true,
+                "label": "Population share",
+                "visible": true
+              },
+              {
+                "fieldName": "AREA_ID",
+                "isEditable": true,
+                "label": "Community Service Area",
+                "visible": true
+              },
+              {
+                "fieldName": "DATA_CURRENCY",
+                "isEditable": true,
+                "label": "Reference year",
+                "visible": true
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Quartile class: {RANKING} of 4. Rank 1 contains the highest values for the selected indicator."
+          }
+        ],
+        "description": "Quartile class: {RANKING} of 4. Rank 1 contains the highest values for the selected indicator.",
+        "title": "{AREA_ID} · Seniors"
+      }
+    },
+    {
+      "id": "1a25936d534-layer-74",
+      "title": "City traffic incidents — reference only",
+      "url": "https://gis.calgary.ca/arcgis/rest/services/pub_CalgaryDotCa/Events/MapServer/1",
+      "visibility": false,
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "fieldConfigurations": [
+          {
+            "name": "START_DT_UTC",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "short",
+              "hour12": "always",
+              "timeStyle": "short"
+            }
+          },
+          {
+            "name": "END_DT_UTC",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "short",
+              "hour12": "always",
+              "timeStyle": "short"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "PointSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Icon",
+                  "material": {
+                    "color": [
+                      230,
+                      116,
+                      118
+                    ]
+                  },
+                  "resource": {
+                    "primitive": "triangle"
+                  },
+                  "size": 8,
+                  "outline": {
+                    "color": [
+                      255,
+                      255,
+                      255
+                    ],
+                    "size": 1
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "showLabels": false,
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "DESCRIPTION",
+                "isEditable": true,
+                "label": "Details",
+                "visible": true
+              },
+              {
+                "fieldName": "START_DT_UTC",
+                "isEditable": true,
+                "label": "Date",
+                "visible": true
+              },
+              {
+                "fieldName": "END_DT_UTC",
+                "isEditable": true,
+                "label": "End",
+                "visible": true
+              },
+              {
+                "fieldName": "INCIDENT_TYPE",
+                "isEditable": true,
+                "label": "INCIDENT_TYPE",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "DESCRIPTION",
+            "isEditable": true,
+            "label": "Details",
+            "visible": true
+          },
+          {
+            "fieldName": "START_DT_UTC",
+            "isEditable": true,
+            "label": "Date",
+            "visible": true
+          },
+          {
+            "fieldName": "END_DT_UTC",
+            "isEditable": true,
+            "label": "End",
+            "visible": true
+          },
+          {
+            "fieldName": "INCIDENT_TYPE",
+            "isEditable": true,
+            "label": "INCIDENT_TYPE",
+            "visible": true
+          }
+        ],
+        "title": "{TITLE}"
+      }
+    },
+    {
+      "id": "1a25936d836-layer-75",
+      "title": "City road / lane closures — reference only",
+      "url": "https://gis.calgary.ca/arcgis/rest/services/pub_CalgaryDotCa/Events/MapServer/0",
+      "visibility": false,
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "fieldConfigurations": [
+          {
+            "name": "START_DT_UTC",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "short",
+              "hour12": "always",
+              "timeStyle": "short"
+            }
+          },
+          {
+            "name": "END_DT_UTC",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "short",
+              "hour12": "always",
+              "timeStyle": "short"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "PointSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Icon",
+                  "material": {
+                    "color": [
+                      229,
+                      57,
+                      53
+                    ]
+                  },
+                  "resource": {
+                    "primitive": "x"
+                  },
+                  "size": 7.6,
+                  "outline": {
+                    "color": [
+                      229,
+                      57,
+                      53
+                    ],
+                    "size": 1.52
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "showLabels": false,
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "DESCRIPTION",
+                "isEditable": true,
+                "label": "Details",
+                "visible": true
+              },
+              {
+                "fieldName": "START_DT_UTC",
+                "isEditable": true,
+                "label": "Start",
+                "visible": true
+              },
+              {
+                "fieldName": "END_DT_UTC",
+                "isEditable": true,
+                "label": "End",
+                "visible": true
+              },
+              {
+                "fieldName": "TRAFFICIMPACT",
+                "isEditable": true,
+                "label": "TRAFFICIMPACT",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "DESCRIPTION",
+            "isEditable": true,
+            "label": "Details",
+            "visible": true
+          },
+          {
+            "fieldName": "START_DT_UTC",
+            "isEditable": true,
+            "label": "Start",
+            "visible": true
+          },
+          {
+            "fieldName": "END_DT_UTC",
+            "isEditable": true,
+            "label": "End",
+            "visible": true
+          },
+          {
+            "fieldName": "TRAFFICIMPACT",
+            "isEditable": true,
+            "label": "TRAFFICIMPACT",
+            "visible": true
+          }
+        ],
+        "title": "{TITLE}"
+      }
+    },
+    {
+      "id": "1a25937aa77-layer-76",
+      "title": "Building roof outlines — DAS",
+      "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/Buildings_from_Digital_Aerial_Survey/FeatureServer/0",
+      "visibility": false,
+      "itemId": "e194ae2bfbb24917bc527835ef5ee7d9",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "minScale": 10000,
+        "fieldConfigurations": [
+          {
+            "name": "CREATE_DT_UTC",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "short",
+              "hour12": "always",
+              "timeStyle": "short"
+            }
+          },
+          {
+            "name": "MOD_DT_UTC",
+            "fieldFormat": {
+              "type": "date-time",
+              "dateStyle": "short",
+              "hour12": "always",
+              "timeStyle": "short"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "PolygonSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Fill",
+                  "material": {
+                    "color": [
+                      158,
+                      178,
+                      192
+                    ],
+                    "transparency": 82
+                  },
+                  "outline": {
+                    "color": [
+                      158,
+                      178,
+                      192
+                    ],
+                    "transparency": 40,
+                    "size": 0.5
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "showLabels": false,
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "BLDG_CODE_DESC",
+                "isEditable": true,
+                "label": "BLDG_CODE_DESC",
+                "visible": true
+              },
+              {
+                "fieldName": "OBSCURED",
+                "isEditable": true,
+                "label": "OBSCURED",
+                "visible": true
+              },
+              {
+                "fieldName": "CREATE_DT_UTC",
+                "isEditable": true,
+                "label": "CREATE_DT_UTC",
+                "visible": true
+              },
+              {
+                "fieldName": "MOD_DT_UTC",
+                "isEditable": true,
+                "label": "MOD_DT_UTC",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "BLDG_CODE_DESC",
+            "isEditable": true,
+            "label": "BLDG_CODE_DESC",
+            "visible": true
+          },
+          {
+            "fieldName": "OBSCURED",
+            "isEditable": true,
+            "label": "OBSCURED",
+            "visible": true
+          },
+          {
+            "fieldName": "CREATE_DT_UTC",
+            "isEditable": true,
+            "label": "CREATE_DT_UTC",
+            "visible": true
+          },
+          {
+            "fieldName": "MOD_DT_UTC",
+            "isEditable": true,
+            "label": "MOD_DT_UTC",
+            "visible": true
+          }
+        ],
+        "title": "Building roof outline {OBJECTID}"
+      }
+    },
+    {
+      "id": "1a25c050def-layer-201",
+      "disablePopup": true,
+      "title": "Live Traffic Cameras — City of Calgary",
+      "url": "https://services1.arcgis.com/AVP60cs0Q9PEA8rH/arcgis/rest/services/TrafficCameras_Public/FeatureServer/0",
+      "visibility": true,
+      "itemId": "a2b8de1a36754ce4b38ee37328c4d66c",
+      "layerType": "ArcGISFeatureLayer",
+      "refreshInterval": 0.5,
+      "layerDefinition": {
+        "minScale": 250000,
+        "featureReduction": {
+          "type": "selection"
+        },
+        "elevationInfo": {
+          "mode": "relativeToGround",
+          "offset": 5
+        },
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "label": "Live traffic camera",
+            "symbol": {
+              "type": "PointSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Icon",
+                  "resource": {
+                    "dataURI": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2229%22%20fill%3D%22%23123f52%22%20stroke%3D%22%23f4fbff%22%20stroke-width%3D%223%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%2222%22%20width%3D%2231%22%20height%3D%2223%22%20rx%3D%224%22%20fill%3D%22%2351c4ce%22%20stroke%3D%22%23f4fbff%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22m45%2027%209-5v23l-9-5Z%22%20fill%3D%22%23f4fbff%22%2F%3E%3Ccircle%20cx%3D%2229%22%20cy%3D%2233.5%22%20r%3D%227%22%20fill%3D%22%23123f52%22%20stroke%3D%22%23f4fbff%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%2220%22%20y%3D%2217%22%20width%3D%2214%22%20height%3D%226%22%20rx%3D%222%22%20fill%3D%22%23f4fbff%22%2F%3E%3C%2Fsvg%3E"
+                  },
+                  "size": 22,
+                  "outline": {
+                    "color": [
+                      244,
+                      251,
+                      255
+                    ],
+                    "size": 1
+                  },
+                  "occludedVisibility": {
+                    "mode": "adaptive"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields",
+            "fieldInfos": [
+              {
+                "fieldName": "Description",
+                "isEditable": true,
+                "label": "Description",
+                "visible": true
+              },
+              {
+                "fieldName": "Quadrant",
+                "isEditable": true,
+                "label": "Quadrant",
+                "visible": true
+              },
+              {
+                "fieldName": "URL",
+                "isEditable": true,
+                "label": "More Info",
+                "visible": true
+              }
+            ]
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "Description",
+            "isEditable": true,
+            "label": "Description",
+            "visible": true
+          },
+          {
+            "fieldName": "Quadrant",
+            "isEditable": true,
+            "label": "Quadrant",
+            "visible": true
+          },
+          {
+            "fieldName": "URL",
+            "isEditable": true,
+            "label": "More Info",
+            "visible": true
+          }
+        ],
+        "title": "{Title}"
+      }
+    },
+    {
+      "id": "1a25c0bdf8c-layer-247",
+      "disablePopup": true,
+      "title": "Live Traffic Cameras — Alberta 511",
+      "url": "https://services.arcgis.com/wjcPoefzjpzCgffS/arcgis/rest/services/Alberta511/FeatureServer/0",
+      "visibility": true,
+      "layerType": "ArcGISFeatureLayer",
+      "refreshInterval": 15,
+      "layerDefinition": {
+        "minScale": 250000,
+        "featureReduction": {
+          "type": "selection"
+        },
+        "elevationInfo": {
+          "mode": "relativeToGround",
+          "offset": 5
+        },
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "label": "Alberta 511 traffic camera",
+            "symbol": {
+              "type": "PointSymbol3D",
+              "symbolLayers": [
+                {
+                  "type": "Icon",
+                  "resource": {
+                    "dataURI": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2229%22%20fill%3D%22%23263f66%22%20stroke%3D%22%23f4fbff%22%20stroke-width%3D%223%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%2222%22%20width%3D%2231%22%20height%3D%2223%22%20rx%3D%224%22%20fill%3D%22%237aaee8%22%20stroke%3D%22%23f4fbff%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22m45%2027%209-5v23l-9-5Z%22%20fill%3D%22%23f4fbff%22%2F%3E%3Ccircle%20cx%3D%2229%22%20cy%3D%2233.5%22%20r%3D%227%22%20fill%3D%22%23263f66%22%20stroke%3D%22%23f4fbff%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2258%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-size%3D%2210%22%20font-weight%3D%22bold%22%20fill%3D%22%23f4fbff%22%3E511%3C%2Ftext%3E%3C%2Fsvg%3E"
+                  },
+                  "size": 22,
+                  "outline": {
+                    "color": [
+                      244,
+                      251,
+                      255
+                    ],
+                    "size": 1
+                  },
+                  "occludedVisibility": {
+                    "mode": "adaptive"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "1a25c75255a-layer-86",
+      "title": "Live Traffic — Esri World Traffic",
+      "url": "https://traffic.arcgis.com/arcgis/rest/services/World/Traffic/MapServer",
+      "visibility": true,
+      "refreshInterval": 5,
+      "itemId": "ff11eb5b930b4fabba15c47feb130de4",
+      "layerType": "ArcGISMapServiceLayer",
+      "layers": [
+        {
+          "id": 0
+        },
+        {
+          "id": 1
+        },
+        {
+          "id": 2,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "text",
+                "text": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "description": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>",
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "objectid",
+                "isEditable": false,
+                "label": "ObjectID",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "severity",
+                "isEditable": false,
+                "label": "Severity",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "incidenttype",
+                "isEditable": false,
+                "label": "Incident Type",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "location",
+                "isEditable": false,
+                "label": "Location",
+                "visible": true
+              },
+              {
+                "fieldName": "description",
+                "isEditable": false,
+                "label": "Description",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "fulldescription",
+                "isEditable": false,
+                "label": "Details",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "start_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "end_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "lastupdated_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "start_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "end_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "lastupdated_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "shape",
+                "isEditable": false,
+                "label": "Shape",
+                "tooltip": "",
+                "visible": false
+              }
+            ],
+            "title": "{incidenttype}"
+          }
+        },
+        {
+          "id": 49
+        },
+        {
+          "id": 3,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "text",
+                "text": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "description": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>",
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "objectid",
+                "isEditable": false,
+                "label": "ObjectID",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "severity",
+                "isEditable": false,
+                "label": "Severity",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "incidenttype",
+                "isEditable": false,
+                "label": "Incident Type",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "location",
+                "isEditable": false,
+                "label": "Location",
+                "visible": true
+              },
+              {
+                "fieldName": "description",
+                "isEditable": false,
+                "label": "Description",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "fulldescription",
+                "isEditable": false,
+                "label": "Details",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "start_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "end_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "lastupdated_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "start_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "end_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "lastupdated_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "shape",
+                "isEditable": false,
+                "label": "Shape",
+                "tooltip": "",
+                "visible": false
+              }
+            ],
+            "title": "{incidenttype}"
+          }
+        },
+        {
+          "id": 50
+        },
+        {
+          "id": 4,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "text",
+                "text": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "description": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>",
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "objectid",
+                "isEditable": false,
+                "label": "ObjectID",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "severity",
+                "isEditable": false,
+                "label": "Severity",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "incidenttype",
+                "isEditable": false,
+                "label": "Incident Type",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "location",
+                "isEditable": false,
+                "label": "Location",
+                "visible": true
+              },
+              {
+                "fieldName": "description",
+                "isEditable": false,
+                "label": "Description",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "fulldescription",
+                "isEditable": false,
+                "label": "Details",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "start_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "end_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "lastupdated_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "start_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "end_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "lastupdated_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "shape",
+                "isEditable": false,
+                "label": "Shape",
+                "tooltip": "",
+                "visible": false
+              }
+            ],
+            "title": "{incidenttype}"
+          }
+        },
+        {
+          "id": 51
+        },
+        {
+          "id": 5
+        },
+        {
+          "id": 6
+        },
+        {
+          "id": 7
+        },
+        {
+          "id": 8
+        },
+        {
+          "id": 9
+        },
+        {
+          "id": 10,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "text",
+                "text": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "description": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>",
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "objectid",
+                "isEditable": false,
+                "label": "ObjectID",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "severity",
+                "isEditable": false,
+                "label": "Severity",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "incidenttype",
+                "isEditable": false,
+                "label": "Incident Type",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "location",
+                "isEditable": false,
+                "label": "Location",
+                "visible": true
+              },
+              {
+                "fieldName": "description",
+                "isEditable": false,
+                "label": "Description",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "fulldescription",
+                "isEditable": false,
+                "label": "Details",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "start_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "end_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "lastupdated_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "start_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "end_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "lastupdated_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "shape",
+                "isEditable": false,
+                "label": "Shape",
+                "tooltip": "",
+                "visible": false
+              }
+            ],
+            "title": "{incidenttype}"
+          }
+        },
+        {
+          "id": 52
+        },
+        {
+          "id": 11,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "text",
+                "text": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "description": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>",
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "objectid",
+                "isEditable": false,
+                "label": "ObjectID",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "severity",
+                "isEditable": false,
+                "label": "Severity",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "incidenttype",
+                "isEditable": false,
+                "label": "Incident Type",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "location",
+                "isEditable": false,
+                "label": "Location",
+                "visible": true
+              },
+              {
+                "fieldName": "description",
+                "isEditable": false,
+                "label": "Description",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "fulldescription",
+                "isEditable": false,
+                "label": "Details",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "start_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "end_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "lastupdated_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "start_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "end_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "lastupdated_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "shape",
+                "isEditable": false,
+                "label": "Shape",
+                "tooltip": "",
+                "visible": false
+              }
+            ],
+            "title": "{incidenttype}"
+          }
+        },
+        {
+          "id": 53
+        },
+        {
+          "id": 12,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "text",
+                "text": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "description": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>",
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "objectid",
+                "isEditable": false,
+                "label": "ObjectID",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "severity",
+                "isEditable": false,
+                "label": "Severity",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "incidenttype",
+                "isEditable": false,
+                "label": "Incident Type",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "location",
+                "isEditable": false,
+                "label": "Location",
+                "visible": true
+              },
+              {
+                "fieldName": "description",
+                "isEditable": false,
+                "label": "Description",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "fulldescription",
+                "isEditable": false,
+                "label": "Details",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "start_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "end_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "lastupdated_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "start_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "end_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "lastupdated_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "shape",
+                "isEditable": false,
+                "label": "Shape",
+                "tooltip": "",
+                "visible": false
+              }
+            ],
+            "title": "{incidenttype}"
+          }
+        },
+        {
+          "id": 54
+        },
+        {
+          "id": 13
+        },
+        {
+          "id": 14
+        },
+        {
+          "id": 15
+        },
+        {
+          "id": 16
+        },
+        {
+          "id": 17
+        },
+        {
+          "id": 18,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "text",
+                "text": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "description": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>",
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "objectid",
+                "isEditable": false,
+                "label": "ObjectID",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "severity",
+                "isEditable": false,
+                "label": "Severity",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "incidenttype",
+                "isEditable": false,
+                "label": "Incident Type",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "location",
+                "isEditable": false,
+                "label": "Location",
+                "visible": true
+              },
+              {
+                "fieldName": "description",
+                "isEditable": false,
+                "label": "Description",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "fulldescription",
+                "isEditable": false,
+                "label": "Details",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "start_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "end_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "lastupdated_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "start_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "end_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "lastupdated_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "shape",
+                "isEditable": false,
+                "label": "Shape",
+                "tooltip": "",
+                "visible": false
+              }
+            ],
+            "title": "{incidenttype}"
+          }
+        },
+        {
+          "id": 55
+        },
+        {
+          "id": 19,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "text",
+                "text": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "description": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>",
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "objectid",
+                "isEditable": false,
+                "label": "ObjectID",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "severity",
+                "isEditable": false,
+                "label": "Severity",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "incidenttype",
+                "isEditable": false,
+                "label": "Incident Type",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "location",
+                "isEditable": false,
+                "label": "Location",
+                "visible": true
+              },
+              {
+                "fieldName": "description",
+                "isEditable": false,
+                "label": "Description",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "fulldescription",
+                "isEditable": false,
+                "label": "Details",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "start_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "end_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "lastupdated_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "start_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "end_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "lastupdated_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "shape",
+                "isEditable": false,
+                "label": "Shape",
+                "tooltip": "",
+                "visible": false
+              }
+            ],
+            "title": "{incidenttype}"
+          }
+        },
+        {
+          "id": 56
+        },
+        {
+          "id": 20,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "text",
+                "text": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "description": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>",
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "objectid",
+                "isEditable": false,
+                "label": "ObjectID",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "severity",
+                "isEditable": false,
+                "label": "Severity",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "incidenttype",
+                "isEditable": false,
+                "label": "Incident Type",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "location",
+                "isEditable": false,
+                "label": "Location",
+                "visible": true
+              },
+              {
+                "fieldName": "description",
+                "isEditable": false,
+                "label": "Description",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "fulldescription",
+                "isEditable": false,
+                "label": "Details",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "start_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "end_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "lastupdated_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "start_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "end_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "lastupdated_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "shape",
+                "isEditable": false,
+                "label": "Shape",
+                "tooltip": "",
+                "visible": false
+              }
+            ],
+            "title": "{incidenttype}"
+          }
+        },
+        {
+          "id": 57
+        },
+        {
+          "id": 21
+        },
+        {
+          "id": 22
+        },
+        {
+          "id": 23
+        },
+        {
+          "id": 24
+        },
+        {
+          "id": 25
+        },
+        {
+          "id": 26,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "text",
+                "text": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "description": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>",
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "objectid",
+                "isEditable": false,
+                "label": "ObjectID",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "severity",
+                "isEditable": false,
+                "label": "Severity",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "incidenttype",
+                "isEditable": false,
+                "label": "Incident Type",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "location",
+                "isEditable": false,
+                "label": "Location",
+                "visible": true
+              },
+              {
+                "fieldName": "description",
+                "isEditable": false,
+                "label": "Description",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "fulldescription",
+                "isEditable": false,
+                "label": "Details",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "start_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "end_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "lastupdated_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "start_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "end_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "lastupdated_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "shape",
+                "isEditable": false,
+                "label": "Shape",
+                "tooltip": "",
+                "visible": false
+              }
+            ],
+            "title": "{incidenttype}"
+          }
+        },
+        {
+          "id": 58
+        },
+        {
+          "id": 27,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "text",
+                "text": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "description": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>",
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "objectid",
+                "isEditable": false,
+                "label": "ObjectID",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "severity",
+                "isEditable": false,
+                "label": "Severity",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "incidenttype",
+                "isEditable": false,
+                "label": "Incident Type",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "location",
+                "isEditable": false,
+                "label": "Location",
+                "visible": true
+              },
+              {
+                "fieldName": "description",
+                "isEditable": false,
+                "label": "Description",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "fulldescription",
+                "isEditable": false,
+                "label": "Details",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "start_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "end_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "lastupdated_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "start_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "end_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "lastupdated_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "shape",
+                "isEditable": false,
+                "label": "Shape",
+                "tooltip": "",
+                "visible": false
+              }
+            ],
+            "title": "{incidenttype}"
+          }
+        },
+        {
+          "id": 59
+        },
+        {
+          "id": 28,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "text",
+                "text": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "description": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>",
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "objectid",
+                "isEditable": false,
+                "label": "ObjectID",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "severity",
+                "isEditable": false,
+                "label": "Severity",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "incidenttype",
+                "isEditable": false,
+                "label": "Incident Type",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "location",
+                "isEditable": false,
+                "label": "Location",
+                "visible": true
+              },
+              {
+                "fieldName": "description",
+                "isEditable": false,
+                "label": "Description",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "fulldescription",
+                "isEditable": false,
+                "label": "Details",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "start_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "end_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "lastupdated_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "start_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "end_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "lastupdated_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "shape",
+                "isEditable": false,
+                "label": "Shape",
+                "tooltip": "",
+                "visible": false
+              }
+            ],
+            "title": "{incidenttype}"
+          }
+        },
+        {
+          "id": 60
+        },
+        {
+          "id": 29
+        },
+        {
+          "id": 30
+        },
+        {
+          "id": 31
+        },
+        {
+          "id": 40
+        },
+        {
+          "id": 45
+        },
+        {
+          "id": 46,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "text",
+                "text": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "description": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>",
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "objectid",
+                "isEditable": false,
+                "label": "ObjectID",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "severity",
+                "isEditable": false,
+                "label": "Severity",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "incidenttype",
+                "isEditable": false,
+                "label": "Incident Type",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "location",
+                "isEditable": false,
+                "label": "Location",
+                "visible": true
+              },
+              {
+                "fieldName": "description",
+                "isEditable": false,
+                "label": "Description",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "fulldescription",
+                "isEditable": false,
+                "label": "Details",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "start_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "end_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "lastupdated_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "start_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "end_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "lastupdated_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "shape",
+                "isEditable": false,
+                "label": "Shape",
+                "tooltip": "",
+                "visible": false
+              }
+            ],
+            "title": "{incidenttype}"
+          }
+        },
+        {
+          "id": 61
+        },
+        {
+          "id": 47,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "text",
+                "text": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "description": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>",
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "objectid",
+                "isEditable": false,
+                "label": "ObjectID",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "severity",
+                "isEditable": false,
+                "label": "Severity",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "incidenttype",
+                "isEditable": false,
+                "label": "Incident Type",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "location",
+                "isEditable": false,
+                "label": "Location",
+                "visible": true
+              },
+              {
+                "fieldName": "description",
+                "isEditable": false,
+                "label": "Description",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "fulldescription",
+                "isEditable": false,
+                "label": "Details",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "start_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "end_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "lastupdated_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "start_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "end_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "lastupdated_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "shape",
+                "isEditable": false,
+                "label": "Shape",
+                "tooltip": "",
+                "visible": false
+              }
+            ],
+            "title": "{incidenttype}"
+          }
+        },
+        {
+          "id": 62
+        },
+        {
+          "id": 48,
+          "popupInfo": {
+            "popupElements": [
+              {
+                "type": "text",
+                "text": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>"
+              },
+              {
+                "type": "attachments",
+                "displayType": "auto"
+              }
+            ],
+            "description": "<div><b>{location}</b></div><div><b>{fulldescription}</b></div><div><br /></div><div>Started: {start_utctime}</div><div>Expected to end: {end_utctime}</div><div><br /></div><div><i>Last updated: {lastupdated_utctime}</i></div>",
+            "showAttachments": true,
+            "fieldInfos": [
+              {
+                "fieldName": "objectid",
+                "isEditable": false,
+                "label": "ObjectID",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "severity",
+                "isEditable": false,
+                "label": "Severity",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "incidenttype",
+                "isEditable": false,
+                "label": "Incident Type",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "location",
+                "isEditable": false,
+                "label": "Location",
+                "visible": true
+              },
+              {
+                "fieldName": "description",
+                "isEditable": false,
+                "label": "Description",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "fulldescription",
+                "isEditable": false,
+                "label": "Details",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "start_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "end_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "lastupdated_localtime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": false
+              },
+              {
+                "fieldName": "start_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Started",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "end_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Expected to End",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "lastupdated_utctime",
+                "format": {
+                  "dateFormat": "shortDateShortTime",
+                  "digitSeparator": false
+                },
+                "isEditable": false,
+                "label": "Last Updated",
+                "tooltip": "",
+                "visible": true
+              },
+              {
+                "fieldName": "shape",
+                "isEditable": false,
+                "label": "Shape",
+                "tooltip": "",
+                "visible": false
+              }
+            ],
+            "title": "{incidenttype}"
+          }
+        },
+        {
+          "id": 63
+        },
+        {
+          "id": 41
+        },
+        {
+          "id": 42
+        },
+        {
+          "id": 43
+        },
+        {
+          "id": 32
+        },
+        {
+          "id": 33
+        },
+        {
+          "id": 34
+        },
+        {
+          "id": 35
+        },
+        {
+          "id": 36
+        },
+        {
+          "id": 37
+        },
+        {
+          "id": 38
+        },
+        {
+          "id": 39
+        },
+        {
+          "id": 44
+        }
+      ],
+      "visibleLayers": [
+        0,
+        1,
+        3,
+        50,
+        4,
+        51,
+        5,
+        6
+      ]
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "dark-gray-base-layer",
+        "opacity": 1,
+        "title": "Dark Gray Base",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/5e9b3685f4c24d8781073dd928ebda50/resources/styles/root.json"
+      },
+      {
+        "id": "dark-gray-reference-layer",
+        "opacity": 1,
+        "title": "Dark Gray Reference",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/747cb7a5329c478cbe6981076cc879c5/resources/styles/root.json",
+        "isReference": true
+      }
+    ],
+    "id": "dark-gray-vector",
+    "title": "Dark Gray Canvas",
+    "elevationLayers": [
+      {
+        "id": "worldElevation",
+        "listMode": "show",
+        "title": "Terrain3D",
+        "url": "https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer",
+        "layerType": "ArcGISTiledElevationServiceLayer"
+      }
+    ]
+  },
+  "ground": {
+    "layers": [
+      {
+        "id": "worldElevation",
+        "listMode": "show",
+        "title": "Terrain3D",
+        "url": "https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer",
+        "layerType": "ArcGISTiledElevationServiceLayer"
+      }
+    ],
+    "transparency": 0,
+    "groundId": "world-elevation"
+  },
+  "version": "1.40",
+  "authoringApp": "ArcGIS API for JavaScript",
+  "authoringAppVersion": "5.2",
+  "spatialReference": {
+    "latestWkid": 3857,
+    "wkid": 102100,
+    "vcsWkid": 105790,
+    "latestVcsWkid": 3855
+  },
+  "timeZone": "system",
+  "viewingMode": "global",
+  "initialState": {
+    "environment": {
+      "lighting": {
+        "type": "sun",
+        "datetime": 1773603461000
+      },
+      "atmosphereEnabled": true,
+      "starsEnabled": true,
+      "weather": {
+        "type": "sunny",
+        "cloudCover": 0.5
+      }
+    },
+    "viewpoint": {
+      "camera": {
+        "position": {
+          "spatialReference": {
+            "latestWkid": 3857,
+            "wkid": 102100
+          },
+          "x": -12700169.227039438,
+          "y": 6625134.4940687055,
+          "z": 78638.67450324539
+        },
+        "heading": 0,
+        "tilt": 0.49999999999767575
+      },
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3857,
+          "wkid": 102100
+        },
+        "xmin": -12725632.276699355,
+        "ymin": 6567276.091239104,
+        "xmax": -12674706.17737909,
+        "ymax": 6685144.829969532
+      }
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "version": "0.6",
+  "kind": "app",
+  "generatedAt": "2026-10-29T07:44:32.124Z",
+  "item": {
+    "title": "Calgary ResponseIQ",
+    "subtitle": "Emergency Response Digital Twin · Planning prototype"
+  },
+  "map": {
+    "type": "webscene",
+    "path": "./scene.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "analysis",
+    "showHeader": true,
+    "theme": {
+      "mode": "dark"
+    },
+    "layout": {
+      "header": {
+        "hidden": false,
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "iq-command-bar"
+          }
+        ]
+      },
+      "left": {
+        "hidden": false,
+        "width": "310px",
+        "title": "Workspace",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "workbench"
+          }
+        ]
+      },
+      "right": {
+        "hidden": false,
+        "width": "330px",
+        "title": "Insights",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "analytics"
+          },
+          {
+            "type": "customMount",
+            "id": "demand-insight"
+          },
+          {
+            "type": "customMount",
+            "id": "traffic-camera-viewer",
+            "title": "Live Traffic & Cameras"
+          },
+          {
+            "type": "customMount",
+            "id": "incident-management",
+            "title": "Incident Management"
+          }
+        ]
+      },
+      "footer": {
+        "hidden": false,
+        "floatingAlignment": "center",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "playback"
+          }
+        ]
+      }
+    },
+    "layoutMode": "floating",
+    "widgets": [
+      {
+        "id": "legend",
+        "type": "legend",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "layers",
+        "type": "layerList",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "search",
+        "type": "search",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "home",
+        "type": "home",
+        "slot": "top-left",
+        "config": {}
+      },
+      {
+        "id": "default-basemap-gallery",
+        "type": "basemapGallery",
+        "slot": "top-right",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "behaviors": [
+      {
+        "id": "responseiq",
+        "label": "ResponseIQ planning engine",
+        "bundlePath": "./src/behaviors/responseiq.js",
+        "sourceSha256": "8ff17edd17798da944032ee9fdb2de583958395e7cb10a8f530221ad72eff031",
+        "sourceFiles": [
+          "src/services/analysis.js",
+          "src/services/result-cache.js",
+          "src/services/selection-state.js",
+          "src/services/workspaces.js",
+          "src/utils/selection-policy.js"
+        ],
+        "modulePaths": [
+          "esri/Graphic",
+          "esri/core/reactiveUtils",
+          "esri/geometry/Point",
+          "esri/geometry/Polygon",
+          "esri/geometry/Polyline",
+          "esri/geometry/operators/differenceOperator",
+          "esri/geometry/operators/geodeticAreaOperator",
+          "esri/geometry/operators/geodeticLengthOperator",
+          "esri/geometry/operators/intersectionOperator",
+          "esri/geometry/operators/unionOperator",
+          "esri/layers/GraphicsLayer",
+          "esri/portal/Portal",
+          "esri/request",
+          "esri/rest/closestFacility",
+          "esri/rest/networkService",
+          "esri/rest/route",
+          "esri/rest/serviceArea",
+          "esri/rest/support/ClosestFacilityParameters",
+          "esri/rest/support/FeatureSet",
+          "esri/rest/support/RouteParameters",
+          "esri/rest/support/ServiceAreaParameters"
+        ],
+        "config": {},
+        "mounts": [
+          "iq-command-bar",
+          "workbench",
+          "analytics",
+          "demand-insight",
+          "playback",
+          "incident-management"
+        ],
+        "ownedLayerIds": [
+          "iq-community-results",
+          "iq-simulation"
+        ],
+        "interactions": [
+          {
+            "id": "iq-map",
+            "trigger": {
+              "type": "map-click"
+            },
+            "actionId": "iq-map-click"
+          },
+          {
+            "id": "iq-community",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "1a25936a044-layer-6"
+            },
+            "actionId": "iq-community-click"
+          },
+          {
+            "id": "iq-result",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "iq-community-results"
+            },
+            "actionId": "iq-community-click"
+          }
+        ],
+        "installedAt": "2026-12-09T21:08:03.767Z"
+      },
+      {
+        "id": "live-traffic-cameras",
+        "label": "Live Traffic Cameras",
+        "bundlePath": "./src/behaviors/live-traffic-cameras.js",
+        "sourceSha256": "657c14dbadd8939117d71190b2f0ed532f9e6ce1c76085fa2c5b65057aed2329",
+        "sourceFiles": [
+          "src/services/selection-state.js",
+          "src/utils/selection-policy.js"
+        ],
+        "modulePaths": [],
+        "config": {},
+        "mounts": [
+          "traffic-camera-viewer"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [
+          {
+            "id": "city-camera-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "1a25c050def-layer-201"
+            },
+            "actionId": "camera-city-select"
+          },
+          {
+            "id": "alberta-camera-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "1a25c0bdf8c-layer-247"
+            },
+            "actionId": "camera-alberta-select"
+          }
+        ],
+        "installedAt": "2026-12-09T21:09:17.868Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "d2fc27db-a3f4-40f0-b39e-7af4a256e907",
+    "presentationMode": "app",
+    "appStylesheet": "src/styles/app.css",
+    "runtime": {
+      "build": "5db666219fbe5faeb2b43e48e1b09912da7300c45db314024eefbd61fe3694e9",
+      "revision": 63,
+      "sdkVersion": "5.2.4",
+      "files": {
+        "index.html": "cb7b80029eeb0349c7054d9d5a0bdff0ba7252acaec09939c921210b2cecaf87",
+        "runtime/runtime.js": "1ca7d9cd11a1bc25ac118d32831ff66881f6203c9ebc9974e2bbade0700e3f4d",
+        "runtime/theme.js": "021d393948b25b63f69f7fe2c0f66c373a76161b68bad02af28ceae7f4349ab9",
+        "runtime/shell.css": "4a3e1f238ca5893da1a6be275e2bcbde37036b14544d92691153792ee4246326",
+        "runtime/locale.js": "46349672319be1ac5d5dad8acc10db2b7f4798319ecdf314332aec6fa00bd3f2",
+        "runtime/auth.js": "a6c6f7b42b4cc54a7841173e9e176b6ffcd676dfdc937c0b4ab0d4f67ca998ec",
+        "nova-app.d.ts": "57166c0257bff32fe20f0870d6c92683eb2b15753f1e45c7f9ceee36da5097bf",
+        "nova-design.schema.json": "adec466c7735f9bb1929b68f1565a597c34981515064302c46614039b499c255"
+      }
+    },
+    "sources": {
+      "design/DESIGN.md": "eace9c08fe15d49b53d5fa5dc7101ba3f9f7b24c65147e564060694323260295",
+      "design/manifest.json": "5adc5c56e809ecb0e990c270773664cc43c8dea31b9aede984ce61dea710b640",
+      "design/tokens.json": "37a9cd844516dd4211cd66e4c7194ec005a2acd5dcb1ada80617e23784a4e971",
+      "src/behaviors/live-traffic-cameras.js": "2a00f59a0fd8ea0bf33f65a98a4dddb8b35e18ecaf48e6433115b87f14eb4ee6",
+      "src/behaviors/responseiq.js": "917145942ecbd037f6bd115a77ecaa11efc96d19a9621fb35b19d409e77a5250",
+      "src/services/analysis.js": "a6d50a1459a4d2381f0afb97bfc8065a9d6fea851b773a811250bbeb76741ecb",
+      "src/services/redesign-extension.txt": "4521bcbfc4020b87edc94a1b865c7db6d39c229c7daeeb980c86aac31c9a193e",
+      "src/services/result-cache.js": "7cb10e20f8a0de408b36c5f8aecb9b0d9f988d83e1d7204730ccd093e49ac84f",
+      "src/services/selection-state.js": "e84831fd842578dcf9e943696368f2b5ef064081f822a6814a3f37262d446915",
+      "src/services/workspaces.js": "928686b8e0057f97dfc939abafbc12cef2587ef3be984740c3e63b4662243f90",
+      "src/styles/app.css": "004de4984ff598f0c362d88ce3a614599b025a6f228f7b8ec41bea2b2575234e",
+      "src/tests/selection-policy.test.js": "cf12d660ba89db64d6725d109b225c63650913caafc2c6a693e5d20b6b64bc13",
+      "src/utils/selection-policy.js": "aac6c99bbde9f41be463c8ef200d7d10682087b9c785ba3265ef12196a67af3e"
+    },
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://www.arcgis.com",
+      "mapId": "output-4b96aabd-287d-4ae8-b415-c809c30af8cc",
+      "mapName": "New Conversation",
+      "viewMode": "3d",
+      "capturedAt": "2026-12-09T05:11:17.873Z"
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": []
+  }
+}

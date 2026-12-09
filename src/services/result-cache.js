@@ -1,0 +1,6 @@
+const DB='responseiq-planning-v2';
+export async function cacheRead(key){return transact(key,null,false);}
+export async function cacheWrite(key,value){return transact(key,value,true);}
+function transact(key,value,write){return new Promise((resolve,reject)=>{const open=indexedDB.open(DB,1);open.onupgradeneeded=()=>open.result.createObjectStore('results');open.onerror=()=>reject(open.error);open.onsuccess=()=>{const db=open.result;const tx=db.transaction('results',write?'readwrite':'readonly');const store=tx.objectStore('results');const req=write?store.put(value,key):store.get(key);let result;req.onsuccess=()=>result=req.result;tx.oncomplete=()=>{db.close();resolve(write?true:result);};tx.onerror=()=>{db.close();reject(tx.error);};};});}
+export function packResult(r){if(!r)return null;return {...r,zones:r.zones.map(z=>({...z,geometry:z.geometry?.toJSON()||null,rows:z.rows.map(({geometry,...row})=>row)}))};}
+export function unpackResult(r,Polygon,communities){if(!r)return null;const byCode=new Map(communities.map(c=>[c.attributes.COMMUNITY_CODE,c.geometry]));return {...r,zones:r.zones.map(z=>({...z,geometry:z.geometry?Polygon.fromJSON(z.geometry):null,rows:z.rows.map(row=>({...row,geometry:byCode.get(row.code)}))}))};}
