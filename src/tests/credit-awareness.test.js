@@ -10,7 +10,10 @@ test('service area estimate uses active facility count once for multiple breaks'
 
 test('optimized route estimate totals OD pairs and final simple route', () => {
   const result = estimateOptimizedRoute({ originCount: 43, destinationCount: 1 });
-  assert.equal(result.estimatedCredits, 0.0265);
+  assert.equal(result.primaryEstimatedCredits, 0.0265);
+  assert.equal(result.contingencyEstimatedCredits, 0.5);
+  assert.equal(result.estimatedCredits, 0.5265);
+  assert.match(result.breakdown.at(-1), /Maximum estimated exposure/);
 });
 
 test('assigned route and closest facility use documented transaction rates', () => {

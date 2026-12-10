@@ -23,12 +23,13 @@ export function estimateServiceArea({ facilityCount, thresholds = [] }) {
 export function estimateOptimizedRoute({ originCount, destinationCount = 1 }) {
   if (!validCount(originCount) || !validCount(destinationCount)) return unknown('Optimized OD + Route', 'Origin or destination count is unavailable.');
   const origins = Number(originCount), destinations = Number(destinationCount), pairs = origins * destinations;
-  const odCredits = rounded(pairs * CREDIT_RATES.odPair), credits = rounded(odCredits + CREDIT_RATES.simpleRoute);
-  return plan('Optimized OD + Route', 'Screen active stations with an Origin-Destination matrix, then route the fastest station to the incident.', credits, [
+  const odCredits = rounded(pairs * CREDIT_RATES.odPair), primaryCredits = rounded(odCredits + CREDIT_RATES.simpleRoute), contingencyCredits = CREDIT_RATES.closestFacilityRoute, credits = rounded(primaryCredits + contingencyCredits);
+  return plan('Fastest Station Route', 'Screen active stations with an Origin-Destination matrix and route the fastest station. If OD Matrix is unavailable, use one Closest Facility solve so the route workflow still completes.', credits, [
     `${origins} origins × ${destinations} destination × ${CREDIT_RATES.odPair} credits per OD pair = ${odCredits} credits.`,
-    `1 final simple route × ${CREDIT_RATES.simpleRoute} credits = ${CREDIT_RATES.simpleRoute} credits.`,
-    `Estimated total = ${credits} credits.`,
-  ]);
+    `Primary path: 1 final simple route × ${CREDIT_RATES.simpleRoute} credits = ${CREDIT_RATES.simpleRoute} credits; primary-path estimate = ${primaryCredits} credits.`,
+    `Contingency disclosed before execution: up to 1 Closest Facility route × ${CREDIT_RATES.closestFacilityRoute} credits = ${contingencyCredits} credits, used only if OD Matrix is unavailable.`,
+    `Maximum estimated exposure for the complete workflow = ${credits} credits.`,
+  ], { primaryEstimatedCredits: primaryCredits, contingencyEstimatedCredits: contingencyCredits });
 }
 
 export function estimateSimpleRoute() {
@@ -45,8 +46,8 @@ export function estimateClosestFacility({ routeCount = 1 } = {}) {
   ]);
 }
 
-function plan(name, description, estimatedCredits, breakdown) {
-  return { name, description, estimatedCredits, breakdown, estimateAvailable: true, rateBasis: 'Esri documented ArcGIS Online standard credit rates; estimate only.' };
+function plan(name, description, estimatedCredits, breakdown, details = {}) {
+  return { name, description, estimatedCredits, breakdown, estimateAvailable: true, rateBasis: 'Esri documented ArcGIS Online standard credit rates; estimate only.', ...details };
 }
 
 function unknown(name, warning) {
