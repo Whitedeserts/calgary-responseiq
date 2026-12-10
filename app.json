@@ -117,7 +117,7 @@
         "id": "responseiq",
         "label": "ResponseIQ planning engine",
         "bundlePath": "./src/behaviors/responseiq.js",
-        "sourceSha256": "e3725f3272b7c4ad3bd7a1b4122e87e03c045cd2d5b622c38c74ece9c63d4602",
+        "sourceSha256": "bc48fe3f759eb0e449ea81942fb183626308a209987246604820032fc1144aca",
         "sourceFiles": [
           "src/services/analysis.js",
           "src/services/credit-awareness.js",
@@ -188,7 +188,7 @@
             "actionId": "iq-community-click"
           }
         ],
-        "installedAt": "2026-12-10T05:24:20.037Z"
+        "installedAt": "2026-12-10T06:05:12.800Z"
       },
       {
         "id": "live-traffic-cameras",
@@ -241,7 +241,7 @@
         "runtime/theme.js": "021d393948b25b63f69f7fe2c0f66c373a76161b68bad02af28ceae7f4349ab9",
         "runtime/shell.css": "4a3e1f238ca5893da1a6be275e2bcbde37036b14544d92691153792ee4246326",
         "runtime/locale.js": "46349672319be1ac5d5dad8acc10db2b7f4798319ecdf314332aec6fa00bd3f2",
-        "runtime/auth.js": "a75ad08f035e30540937574a4cf4c57476a1c2024119b0e9ddde0afbb40d23f6",
+        "runtime/auth.js": "2332642aa2246ac07281f07ef767439858691b3db368a151755c4d08c59595d1",
         "nova-app.d.ts": "57166c0257bff32fe20f0870d6c92683eb2b15753f1e45c7f9ceee36da5097bf",
         "nova-design.schema.json": "adec466c7735f9bb1929b68f1565a597c34981515064302c46614039b499c255"
       }
@@ -251,7 +251,7 @@
       "design/manifest.json": "5adc5c56e809ecb0e990c270773664cc43c8dea31b9aede984ce61dea710b640",
       "design/tokens.json": "37a9cd844516dd4211cd66e4c7194ec005a2acd5dcb1ada80617e23784a4e971",
       "src/behaviors/live-traffic-cameras.js": "a6eaac6a67135adfc5efabf4372108f8abfb92290449d0f184d87405c725fc89",
-      "src/behaviors/responseiq.js": "6c7f723590dd19284ccd3022d77f58595a9f9fabc5515aa7f422a9a9456a57b9",
+      "src/behaviors/responseiq.js": "80cb21d203ec2a9d0661ec3fc67c7f08e00a2fbc036b1f5bd2d8ab90f102fa8d",
       "src/services/analysis.js": "1c1aae3358f4bf064f2dc9a0299dafb7bc768f15e494928b2cc2647b3931ef87",
       "src/services/credit-awareness.js": "6afd2f205e26eb59a878fea8a43f01d5cc6a336e74f3c14548fbaacd9bcf93da",
       "src/services/redesign-extension.txt": "4521bcbfc4020b87edc94a1b865c7db6d39c229c7daeeb980c86aac31c9a193e",
